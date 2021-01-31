@@ -14,7 +14,7 @@
       - _USBTethering_ : If you don't have a compatible network card, so you want to share net from your phone
       - _Debug_ : If you would like to see debug information (it has everything inside it) (**Not recommended)**
 7. Choose option **2**, then drag the **Config.plist** from the chosen **EFI** folder into the terminal.
-8. Choose option **3**, and type `MacbookPro11,1 1`. When ready, press `q` to exit.
+8. Choose option **3**, and type `MacbookPro11,2 1`. When ready, press `q` to exit.
     * **Note:** If you need more explanation, check the PDF file.
 9. Copy **EFI** folder to the root directory of `USB_EFI`
 10. Unmount the USB drive and unplug it
