@@ -10,9 +10,8 @@
 5. Mount the `USB_EFI` partition.
 6. Extract GenSMBIOS, open a terminal, cd into its folder and execute `./GenSMBIOS.command`
     * **IMPORTANT!** Decide which EFI version would you like to use.
-      - AirportNetworkCard: You have an Apple Airport card with an adapter built in
-      - Debug: You would like to see debug information (it has everything inside it)
-      - USBTethering: You have no macOS compatible card, but you have a smartphone to share internet
+      - AirportNetworkCard: You have an Apple Airport card with an adapter built in (**Recommended**)
+      - Debug: You would like to see debug information (it has everything inside it, so literally in every other case)
 7. Choose option **2**, then drag the **Config.plist** from the chosen **EFI** folder into the terminal.
 8. Choose option **3**, and type `MacbookPro11,1 1`. When ready, press `q` to exit.
     * **Note:** If you need more explanation, check the PDF file.
