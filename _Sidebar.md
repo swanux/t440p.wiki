@@ -9,8 +9,7 @@
 
 ### Installation
 * [Prepare BIOS](https://github.com/swanux/t440p/wiki/Prepare-BIOS)
-* macOS 10.14-10.15
-* macOS 11.1
+* [Installing macOS](https://github.com/swanux/t440p/wiki/Installing-macOS)
 
 ### Others
 * Optional fixes / extras
