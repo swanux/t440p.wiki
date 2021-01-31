@@ -8,7 +8,7 @@
 * [Create USB](https://github.com/swanux/t440p/wiki/Create-USB)
 
 ### Installation
-* Prepare BIOS
+* [Prepare BIOS](https://github.com/swanux/t440p/wiki/Prepare-BIOS)
 * macOS 10.14-10.15
 * macOS 11.1
 
