@@ -12,6 +12,6 @@
 * [Installing macOS](https://github.com/swanux/t440p/wiki/Installing-macOS)
 
 ### Others
-* [Optional fixes / extras](https://github.com/swanux/t440p/wiki/Optional-fixes---extras)
+* [Optional fixes, extras](https://github.com/swanux/t440p/wiki/Optional-fixes,-extras)
 * Providing feedback
 * Credits
