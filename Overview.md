@@ -22,6 +22,7 @@ This guide is compatible with **Linux**. (You can follow it on macOS though with
 - Ultra Dock problems (sleep/shutdown causes kernel panic and reboot when docked) Also for some people there may be sleep problems even without external display.
 - WiFi and Bluetooth
 - SD card reader
+- Onboard VGA
 
 ### Dependencies
 * p7zip
