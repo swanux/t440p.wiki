@@ -22,3 +22,13 @@ This guide is compatible with **Linux**. (You can follow it on macOS though with
 - Ultra Dock problems (sleep/shutdown causes kernel panic and reboot when docked) Also for some people there may be sleep problems even without external display.
 - WiFi and Bluetooth
 - SD card reader
+
+### Dependencies
+* p7zip
+* python
+* bash
+* git
+* dmg2image
+* udisksctl
+* 10GB or bigger USB drive (8GB is enough for Big Sur)
+* Compatible network card / Android phone with USB cable
