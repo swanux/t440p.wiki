@@ -1,7 +1,7 @@
 ## Content
 
 ### Information
-* Overview
+* [Overview](https://github.com/swanux/t440p/wiki/Overview)
 
 ### Preparation
 * Create USB
