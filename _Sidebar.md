@@ -5,7 +5,7 @@
 * [Fixes](https://github.com/swanux/t440p/wiki/Fixes)
 
 ### Preparation
-* Create USB
+* [Create USB](https://github.com/swanux/t440p/wiki/Create-USB)
 
 ### Installation
 * Prepare BIOS
