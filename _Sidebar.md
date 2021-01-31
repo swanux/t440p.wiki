@@ -1,19 +1,17 @@
 ## Content
 
-* Information
-  * Overview
-  * Dependencies
+### Information
+* Overview
+
+### Preparation
 * Create USB
-  * Prepare
-  * Flash
-* Installation
-  * Prepare BIOS
-  * macOS 10.14-10.15
-    * Preinstall
-    * Postinstall
-  * macOS 11.1
-    * Preinstall
-    * Postinstall
+
+### Installation
+* Prepare BIOS
+* macOS 10.14-10.15
+* macOS 11.1
+
+### Others
 * Optional fixes / extras
 * Providing feedback
 * Credits
