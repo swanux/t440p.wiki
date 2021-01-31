@@ -2,7 +2,7 @@
 
 ### Information
 * [Overview](https://github.com/swanux/t440p/wiki/Overview)
-* Fixes
+* [Fixes](https://github.com/swanux/t440p/wiki/Fixes)
 
 ### Preparation
 * Create USB
