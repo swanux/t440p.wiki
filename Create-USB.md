@@ -8,7 +8,7 @@
 3. During execution after download you need to provide the name of your USB device from a list. **Pay attention to it's size!**
 4. Select macOS version & wait until script executes (it will take a long time... Be patient.)
 5. Mount the `USB_EFI` partition.
-6. Extract GenSMBIOS, open a terminal, cd into its folder and execute `./GenSMBIOS.command`
+6. Open a terminal in the GenSMBIOS folder and execute `./GenSMBIOS.command`
     * **IMPORTANT!** Decide which EFI version would you like to use.
       - AirportNetworkCard: You have an Apple Airport card with an adapter built in (**Recommended**)
       - Debug: You would like to see debug information (it has everything inside it, so literally in every other case)
