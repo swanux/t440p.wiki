@@ -12,6 +12,4 @@
 7. After you've booted, press **Win+Space**, write in **settings** then press enter. Click on **Trackpad**, and **uncheck Force Click and haptic feedback**. Now your trackapad will work fine.
 8. **Win+Space** again, and open **terminal**. Type `sudo diskutil mountDisk disk0`
 9. Open Finder and copy **EFI** folder from `USB_EFI` partition to the main disk's `EFI` partition.
-10. Copy **SoundFix.zip** to your Desktop and extract it. Then open the folder in terminal and run `bash install.sh` to install it.
-    - After it's done, you can delete the files if you wish.
-11. Unplug the USB drive and reboot your laptop. Now you can enjoy your working installation! Optionally follow the rest of the guide.
+10. Unplug the USB drive and reboot your laptop. Now you can enjoy your working installation! Optionally follow the rest of the guide.
