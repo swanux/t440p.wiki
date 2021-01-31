@@ -14,4 +14,4 @@
 ### Others
 * [Optional fixes, extras](https://github.com/swanux/t440p/wiki/Optional-fixes,-extras)
 * Providing feedback
-* Credits
+* [Credits](https://github.com/swanux/t440p/wiki/Credits)
