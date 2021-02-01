@@ -27,8 +27,6 @@ This guide is compatible with **Linux**. (You can follow it on macOS though with
 ### Dependencies
 * python
 * bash
-* git
 * dmg2image
-* udisksctl
 * 4GB or bigger USB drive
 * Compatible network card / Android phone with USB cable
