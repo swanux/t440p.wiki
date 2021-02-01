@@ -25,11 +25,10 @@ This guide is compatible with **Linux**. (You can follow it on macOS though with
 - Onboard VGA
 
 ### Dependencies
-* p7zip
 * python
 * bash
 * git
 * dmg2image
 * udisksctl
-* 10GB or bigger USB drive (8GB is enough for Big Sur)
+* 4GB or bigger USB drive
 * Compatible network card / Android phone with USB cable
