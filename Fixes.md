@@ -9,4 +9,4 @@
 - To fix sleep problems when no external display is attatched to the dock, check [here](https://github.com/swanux/t440p/issues/2#issuecomment-667629213)
 
 ### Alps Touchpad (from T450)
-Refer to [this](https://github.com/swanux/t440p/issues/9) issue for solution.
+- Refer to [this](https://github.com/swanux/t440p/issues/9) issue for solution.
