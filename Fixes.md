@@ -7,3 +7,6 @@
 ### Dock problems
 - Use your mini DP instead of the dock's display output. Keep your dock's display output free. Reference [here](/../../issues/1#issuecomment-660651049)
 - To fix sleep problems when no external display is attatched to the dock, check [here](https://github.com/swanux/t440p/issues/2#issuecomment-667629213)
+
+### Alps Touchpad (from T450)
+Refer to [this](https://github.com/swanux/t440p/issues/9) issue for solution.
