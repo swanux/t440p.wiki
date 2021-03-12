@@ -9,4 +9,4 @@
 - To fix sleep problems when no external display is attatched to the dock, check [here](https://github.com/swanux/t440p/issues/2#issuecomment-667629213)
 
 ### Alps Touchpad (from T450)
-- You can use [this](https://github.com/notthebee/t440p-hackintosh/tree/master/Alps%20drivers/Unmodified%20Alps) kext instead of the default one.
+- You can use the driver from Tools/alps_driver.zip (available [here](https://raw.githubusercontent.com/swanux/t440p/master/Tools/alps_driver.zip)) instead of the default kext.
